@@ -1,0 +1,1 @@
+CUDA_VISIBLE_DEVICES=0,1,2 torchrun   --nproc_per_node=3   tools/train_bevdet_mmengine_float.py   --config projects/bevdet_mmengine/bevdet_r50_repro.py   --pool-backend cuda   --batch-size 8   --num-workers 4   --work-dir work_dirs/bevdet-r50-mmengine-repro

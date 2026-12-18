@@ -1,0 +1,30 @@
+# 用法（仓库根目录执行）：
+#   conda create -n bevdet python=3.9 -y && conda activate bevdet
+#   pip install torch==2.6.0 torchvision==0.21.0 \
+#     --index-url https://download.pytorch.org/whl/cu124
+#   pip install -r requirements.txt
+#
+torch==2.6.0
+torchvision==0.21.0
+numpy==1.26.4
+mmengine==0.10.7
+# torchrun (torch.distributed.elastic) 在 Python 3.9 下需要该回填包，
+# 否则 `torchrun tools/train_bevdet_mmengine_float.py` 直接 ImportError。
+importlib-metadata==8.7.1
+onnx==1.19.1
+onnxruntime-gpu==1.19.2
+onnxscript==0.7.1
+onnxslim==0.1.95
+onnx-graphsurgeon==0.6.1
+nuscenes-devkit==1.2.0
+pyquaternion==0.9.9
+pycocotools==2.0.11
+opencv-python==4.11.0.86
+opencv-python-headless==4.11.0.86
+pillow==11.3.0
+tqdm==4.65.2
+ml_dtypes==0.5.4
+shapely==2.0.7
+scipy==1.13.1
+matplotlib==3.9.4
+scikit-learn==1.6.1

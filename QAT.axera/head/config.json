@@ -1,0 +1,16 @@
+{
+    "global_config": {
+        "is_symmetric": true,
+        "input": {
+            "dtype": "S16",
+            "qmin": -32768,
+            "qmax": 32767
+        },
+        "weight": {
+            "dtype": "S8",
+            "qmin": -127,
+            "qmax": 127
+        }
+    },
+    "regional_configs": []
+}

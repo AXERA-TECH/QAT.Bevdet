@@ -1,0 +1,1 @@
+python tools/train_bevdet_mmengine_qat.py   --config projects/bevdet_mmengine/bevdet_r50_repro.py   --qat-config QAT.axera/resnet50/config.json   --load-from work_dirs/bevdet-r50-mmengine-repro/epoch_24_ema.pth   --work-dir work_dirs/bevdet-r50-mmengine-qat   --onnx-dir onnx_output_mmengine_qat   --onnx-mode full   --pool-backend cuda   --device cuda:0   --epochs 2
